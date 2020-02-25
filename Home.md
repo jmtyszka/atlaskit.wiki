@@ -7,14 +7,14 @@ These python and bash scripts provide convenience features for working with inte
 | Python   | High-level coding | 3.4+ | https://www.python.org/ |
 | FSL      | Neuroimaging analysis | 5.0.9+ | https://fsl.fmrib.ox.ac.uk/ |
 | ANTs     | Image warp registration | 2.1.0+ | https://github.com/stnava/ANTs/ |
-| CIT168   | Templates and amygdala atlas | 1.0.1+ | http://evendim.caltech.edu/amygdala-atlas/ |
+| CIT168   | Templates and amygdala atlas | 1.0.3+ | https://osf.io/hksa6/ |
 
 ## Registering the CIT168 atlas to an individual brain
-The CIT168 atlas provides both a T1w and T2w template. Both are accurately registerd to each other (ie they're in the same space) so you can register the atlas to just an individual T1w image or to a similar pair of T1w and T2w images from an individual. If you only have T1w 3D structural images, use the tmp2ind_T1.sh script. If you have both T1w and T2w 3D structural images for an individual participant, use the tmp2ind_T1T2.sh script which makes use of both contrasts during the registration.
+The CIT168 atlas provides both a T1w and T2w template. Both are accurately registered to each other (ie they're in the same space) so you can register the atlas to just an individual T1w image or to a similar pair of T1w and T2w images from an individual. If you only have T1w 3D structural images, use the tmp2ind_T1.sh script. If you have both T1w and T2w 3D structural images for an individual participant, use the tmp2ind_T1T2.sh script which makes use of both contrasts during the registration.
 
 Run either script with no arguments for help on usage.
 
-## Creating a midspace template from your own data
+## Creating a mid-space template from your own data
 We've included a pair of scripts for convenience that simply wrap the antsMultivariateTemplateConstruction.sh command. midspace_T1.sh constructs a minimum deformation midspace template from a set of T1w individual images only, and midspace_T1T2.sh constructs a T1w and T2w template pair from accurately registered T1w and T2w individual images.
 
 To run either script:
